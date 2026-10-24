@@ -14,14 +14,6 @@
 
 ---
 
-## 🧑‍💻 About Me
-
-I'm a Computer Science student passionate about writing `clean`, `structured`, and `efficient` code.  
-My approach is simple: ship working systems and relentlessly improve them through iteration.  
-I thrive at the intersection of algorithmic thinking and real-world engineering.
-
----
-
 ## 🛠️ Tech Stack
 
 **Languages**
