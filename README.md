@@ -88,13 +88,3 @@ Comparing direct and physics-aided hybrid models, with a focus on data efficienc
   <img alt="CloudWatch" src="https://img.shields.io/badge/CloudWatch-475569?style=flat-square" />
 </div>
 
-**Engineering:** Microservices · Event-Driven Architecture · Serverless Computing
-
-**Machine Learning:** Feature Engineering · Model Evaluation · Cross-Validation · Hybrid Modeling
-
----
-
-<div align="center">
-  <p><strong>Open to software engineering and AI/ML internships, research opportunities, and collaborations.</strong></p>
-  <img width="100%" alt="Decorative footer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:2563EB&amp;height=100&amp;section=footer" />
-</div>
