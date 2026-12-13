@@ -13,7 +13,6 @@
 
 I'm a Computer Science and Engineering student at **Sabancı University**, focused on applied machine learning and reliable software systems.
 
-- 💼 Building cloud-native microservices for Siemens Industrial Edge as a working student.
 - 🔬 Conducting machine learning research through the PURE program at Sabancı University.
 - 🌍 Completed a Computer Science exchange semester at TU Berlin in 2026.
 
