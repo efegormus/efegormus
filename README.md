@@ -1,64 +1,77 @@
+
 <h1 align="center">Hi, I'm Efe Görmüş 👋</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/efe-g%C3%B6rm%C3%BC%C5%9F-35a073390/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:efe.gormus@sabanciuniv.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Open%20to%20Opportunities-3fb950?style=for-the-badge"/>
+  <strong>Software Engineer @ Siemens · Undergraduate Researcher @ Sabancı University</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CS%20%40%20Sabancı%20University-161b22?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Exchange%20%40%20TU%20Berlin%202026-1f2937?style=flat-square"/>
+  Machine Learning · Applied AI · Cloud-Native Software Engineering
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/efe-g%C3%B6rm%C3%BC%C5%9F-35a073390/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="mailto:efe.gormus@sabanciuniv.edu"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" /></a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
+
+I'm a Computer Science and Engineering student at **Sabancı University**, interested in building reliable software systems and applying machine learning to real-world problems.
+
+- **Siemens** — Software Engineering Working Student, developing cloud-native microservices for Industrial Edge.
+- **PURE Research Program** — Undergraduate researcher exploring physics-aided machine learning under limited-data conditions.
+- **TU Berlin** — Former Computer Science exchange student (2026).
+
+My long-term interests include applied AI, scientific machine learning, and scalable software systems.
+
+## Research
+
+### Physics-Aided Hybrid Machine Learning · Ongoing
+
+Investigating whether incorporating physical knowledge into machine learning models can improve predictive accuracy when training data is limited.
+
+- Comparing direct machine learning and physics-aided hybrid approaches.
+- Exploring model performance and generalization under limited-data conditions.
+- Using RMSE on unseen test data as the evaluation metric.
+
+`Python` · `Machine Learning` · `Hybrid Modeling` · `Scientific Computing`
+
+## Selected Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| **Startup Success Prediction** | Machine learning pipeline for analyzing early-stage startup success, including feature engineering, model comparison, and cross-validation. | Python, ML |
+| **ErasmusHub** | Mobile community application connecting Erasmus students and enabling peer-to-peer experience sharing. | Dart, Flutter |
+| **E-Commerce Web Application** | Web application implementing online shopping workflows with reusable application components. | C#, .NET |
+| **VEX Robotics** | Led a competitive robotics team, coordinating programming, design, and system integration; achieved top national rankings in Türkiye. | C++, Robotics |
+
+## Technical Toolkit
 
 **Languages**
 
-![C++](https://img.shields.io/badge/C++-f34b7d?style=flat-square&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
 
-**Core Areas**
+**Frameworks & Tools**
 
-![Algorithms](https://img.shields.io/badge/Algorithms%20%26%20Data%20Structures-58a6ff?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-bc8cff?style=flat-square)
-![System Design](https://img.shields.io/badge/System%20Design-d29922?style=flat-square)
-![Data Science](https://img.shields.io/badge/Data%20Science-39d353?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 
----
+**Cloud & Backend:** AWS Lambda, DynamoDB, S3, SQS, SNS, CloudWatch, microservices, event-driven architecture.
 
-## 🚀 Projects
-
-### 📊 Startup Success Prediction &nbsp; ![ML](https://img.shields.io/badge/ML-bc8cff?style=flat-square)
-
-Machine learning model analyzing early-stage startup data to predict success probability.  
-Designed with structured preprocessing and evaluation pipelines for clean, reproducible results.
-
-`Python` &nbsp; · &nbsp; `Machine Learning` &nbsp; · &nbsp; `Data Science`
+**Machine Learning:** Data preprocessing, feature engineering, model comparison, cross-validation, hybrid modeling.
 
 ---
 
-### 🤖 VEX Robotics – Team Captain &nbsp; ![Captain](https://img.shields.io/badge/Captain-d29922?style=flat-square) ![Top National 🇹🇷](https://img.shields.io/badge/Top%20National%20🇹🇷-3fb950?style=flat-square)
-
-Led software architecture and system integration for a competitive robotics team.  
-Coordinated hardware-software interaction across subsystems.  
-Achieved **Top National Rankings in Turkey for 3 consecutive years**.
-
----
-
-## 📫 Connect
-
-| | |
-|---|---|
-| 📧 Email | efe.gormus@sabanciuniv.edu |
-| 💼 LinkedIn | [linkedin.com/in/efegormus](https://linkedin.com/in/efegormus) |
-| 🐙 GitHub | [github.com/efegormus](https://github.com/efegormus) |
-
----
-
-<p align="center"><i>"Build. Ship. Improve. Repeat."</i></p>
+<p align="center">
+  <strong>Open to software engineering and AI/ML internships, research opportunities, and collaborations.</strong>
+</p>
